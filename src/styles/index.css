@@ -1,0 +1,180 @@
+:root {
+  --green: #2e4a32;
+  --cream: #fdf9f2;
+  --text: #2f2f2f;
+  --border: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.nav-cta {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.nav-cta:hover {
+  background: #243d2a;
+  transform: translateY(-1px);
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  color: var(--green);
+}
+
+/* Hero */
+.hero {
+  padding: 4rem 2rem;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-text h1 {
+  color: var(--green);
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  max-width: 520px;
+}
+
+.hero-btn {
+  margin-top: 1.5rem;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Offerings */
+.offerings {
+  padding-bottom: 5.5rem;
+  position: relative;
+}
+
+
+.offerings h2 {
+  text-align: center;
+  color: var(--green);
+  margin-bottom: 3rem;
+}
+
+.offer-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.offer-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.offer-card h3 {
+  margin-top: 0;
+  color: var(--green);
+}
+
+.offer-cta {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.offer-cta .btn-secondary {
+  background: transparent;
+  color: var(--green);
+  border: 2px solid var(--green);
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.offer-cta .btn-secondary:hover {
+  background: var(--green);
+  color: #fff;
+}
+
+
+/* Footer */
+.site-footer {
+  padding: 3rem 2rem;
+  background: var(--green);
+  color: #fdf9f2;
+  text-align: center;
+}
+
+.footer-btn {
+  margin: 1rem 0;
+  background: #ffffff;
+  color: var(--green);
+}
+
+.footer-btn:hover {
+  opacity: 0.9;
+}
+
+copyright {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
